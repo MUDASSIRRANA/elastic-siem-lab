@@ -1,0 +1,6 @@
+.env
+*.crt
+*.key
+*.pem
+*.p12
+*.jks
